@@ -1,8 +1,2 @@
 photos/
 *.sql
-*.zip
-*.rar
-*.log
-.env
-node_modules/
-vendor/
